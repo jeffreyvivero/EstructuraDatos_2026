@@ -9,5 +9,12 @@ package semana1_nodos;
  * @author jeffr
  */
 public class Nodo {
+    int dato;
+    Nodo siguiente;  // Nuestro "puntero" al siguiente enlace
+    
+    public Nodo(int dato){
+        this.dato = dato;
+        this.siguiente = null;
+    }
     
 }
